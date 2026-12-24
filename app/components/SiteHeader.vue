@@ -35,7 +35,7 @@ onUnmounted(() => {
 <template>
   <header class="sticky top-0 z-40 border-b border-night-line/70 bg-night/70 text-paper backdrop-blur-xl" @keydown="onKeydown">
     <div class="page-shell flex min-h-[78px] items-center justify-between gap-4">
-      <NuxtLinkLocale class="inline-flex shrink-0 items-center gap-[.55rem] font-display text-[1.1rem] font-extrabold tracking-[-.04em] text-paper no-underline" to="/" :aria-label="$t('app.home')" @click="isMenuOpen = false"><span class="grid size-[1.8rem] place-items-center rounded-full bg-night-soft text-dawn text-[1.2rem]">◷</span> voyageclock</NuxtLinkLocale>
+      <NuxtLinkLocale class="inline-flex shrink-0 items-center text-paper no-underline" to="/" :aria-label="$t('app.home')" @click="isMenuOpen = false"><SiteLogo /></NuxtLinkLocale>
       <button
         ref="menuButton"
         type="button"

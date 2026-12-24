@@ -19,6 +19,7 @@ useHead({
   },
   link: () => [
     ...localeHead.value.link,
+    { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
   ],
   meta: () => localeHead.value.meta,
 })
@@ -36,7 +37,7 @@ useHead({
     />
     <main><NuxtPage /></main>
     <footer class="page-shell flex items-center justify-between border-t border-night-line py-6 pb-8 text-[.85rem] text-paper/45 max-[560px]:items-start max-[560px]:flex-col max-[560px]:gap-[.7rem]">
-      <NuxtLinkLocale class="inline-flex items-center gap-[.55rem] font-display text-[1.1rem] font-extrabold tracking-[-.04em] text-paper no-underline hover:text-dawn" to="/"><span class="grid size-[1.8rem] place-items-center rounded-full bg-night-soft text-dawn text-[1.2rem]">◷</span> voyageclock</NuxtLinkLocale>
+      <NuxtLinkLocale class="inline-flex items-center text-paper no-underline hover:text-dawn" to="/"><SiteLogo /></NuxtLinkLocale>
       <span>{{ $t('app.tagline') }}</span>
     </footer>
   </div>
