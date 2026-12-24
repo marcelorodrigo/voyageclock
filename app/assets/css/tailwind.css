@@ -7,14 +7,32 @@
 @import '@ui-sdk/core/web.css' layer(components);
 
 @theme {
-  --color-ink: #20352d;
-  --color-muted: #718077;
+  --color-paper: #f6f6f1;
 
-  --color-green: #397853;
-  --color-green-dark: #265d3f;
-
-  --color-paper: #f7f8f3;
+  --color-night: #0d1c17;
+  --color-night-soft: #152a22;
+  --color-night-line: #244035;
+  --color-dawn: #f2c98a;
 
   --font-sans: 'DM Sans', sans-serif;
   --font-display: 'Manrope', sans-serif;
+
+  --container-page: 72rem;
+  --gutter: clamp(1rem, 3vw, 1.5rem);
+}
+
+@utility page-shell {
+  width: min(var(--container-page), calc(100% - (var(--gutter) * 2)));
+  margin-inline: auto;
+}
+
+@layer base {
+  a {
+    color: inherit;
+  }
+
+  ::selection {
+    background-color: var(--color-dawn);
+    color: var(--color-night);
+  }
 }

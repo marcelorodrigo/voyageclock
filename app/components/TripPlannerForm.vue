@@ -70,44 +70,44 @@ function submit(): void {
 <template>
   <form class="grid gap-6" @submit.prevent="submit">
     <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
-      <label class="grid gap-2 text-[.9rem] font-[650] text-ink">
+      <label class="grid gap-2 text-[.9rem] font-[650] text-paper/85">
         <span>{{ $t('form.origin') }}</span>
-        <select v-model="input.originTimeZone" class="min-h-12 w-full rounded-[.7rem] border border-[#d8dfd5] bg-white px-[.8rem] py-[.7rem] font-[inherit] text-ink focus:border-green focus:outline-[3px] focus:outline-[#b6d6b0]" required>
+        <select v-model="input.originTimeZone" class="min-h-12 w-full rounded-xl border border-night-line bg-night-soft px-[.85rem] py-[.7rem] font-[inherit] text-paper focus:border-dawn focus:outline-[3px] focus:outline-dawn/30" required>
           <option v-for="zone in timeZones" :key="`origin-${zone}`" :value="zone">{{ zone.replaceAll('_', ' ') }}</option>
         </select>
       </label>
-      <label class="grid gap-2 text-[.9rem] font-[650] text-ink">
+      <label class="grid gap-2 text-[.9rem] font-[650] text-paper/85">
         <span>{{ $t('form.destination') }}</span>
-        <select v-model="input.destinationTimeZone" class="min-h-12 w-full rounded-[.7rem] border border-[#d8dfd5] bg-white px-[.8rem] py-[.7rem] font-[inherit] text-ink focus:border-green focus:outline-[3px] focus:outline-[#b6d6b0]" required>
+        <select v-model="input.destinationTimeZone" class="min-h-12 w-full rounded-xl border border-night-line bg-night-soft px-[.85rem] py-[.7rem] font-[inherit] text-paper focus:border-dawn focus:outline-[3px] focus:outline-dawn/30" required>
           <option v-for="zone in timeZones" :key="`destination-${zone}`" :value="zone">{{ zone.replaceAll('_', ' ') }}</option>
         </select>
       </label>
-      <label class="grid gap-2 text-[.9rem] font-[650] text-ink">
+      <label class="grid gap-2 text-[.9rem] font-[650] text-paper/85">
         <span>{{ $t('form.departure') }}</span>
-        <input v-model="input.departureLocal" class="min-h-12 w-full rounded-[.7rem] border border-[#d8dfd5] bg-white px-[.8rem] py-[.7rem] font-[inherit] text-ink focus:border-green focus:outline-[3px] focus:outline-[#b6d6b0]" type="datetime-local" required>
+        <input v-model="input.departureLocal" class="min-h-12 w-full rounded-xl border border-night-line bg-night-soft px-[.85rem] py-[.7rem] font-[inherit] text-paper focus:border-dawn focus:outline-[3px] focus:outline-dawn/30" type="datetime-local" required>
       </label>
-      <label class="grid gap-2 text-[.9rem] font-[650] text-ink">
+      <label class="grid gap-2 text-[.9rem] font-[650] text-paper/85">
         <span>{{ $t('form.arrival') }}</span>
-        <input v-model="input.arrivalLocal" class="min-h-12 w-full rounded-[.7rem] border border-[#d8dfd5] bg-white px-[.8rem] py-[.7rem] font-[inherit] text-ink focus:border-green focus:outline-[3px] focus:outline-[#b6d6b0]" type="datetime-local" required>
+        <input v-model="input.arrivalLocal" class="min-h-12 w-full rounded-xl border border-night-line bg-night-soft px-[.85rem] py-[.7rem] font-[inherit] text-paper focus:border-dawn focus:outline-[3px] focus:outline-dawn/30" type="datetime-local" required>
       </label>
-      <label class="grid gap-2 text-[.9rem] font-[650] text-ink">
+      <label class="grid gap-2 text-[.9rem] font-[650] text-paper/85">
         <span>{{ $t('form.bedtime') }}</span>
-        <input v-model="input.usualBedtime" class="min-h-12 w-full rounded-[.7rem] border border-[#d8dfd5] bg-white px-[.8rem] py-[.7rem] font-[inherit] text-ink focus:border-green focus:outline-[3px] focus:outline-[#b6d6b0]" type="time" required>
+        <input v-model="input.usualBedtime" class="min-h-12 w-full rounded-xl border border-night-line bg-night-soft px-[.85rem] py-[.7rem] font-[inherit] text-paper focus:border-dawn focus:outline-[3px] focus:outline-dawn/30" type="time" required>
       </label>
-      <label class="grid gap-2 text-[.9rem] font-[650] text-ink">
+      <label class="grid gap-2 text-[.9rem] font-[650] text-paper/85">
         <span>{{ $t('form.wakeTime') }}</span>
-        <input v-model="input.usualWakeTime" class="min-h-12 w-full rounded-[.7rem] border border-[#d8dfd5] bg-white px-[.8rem] py-[.7rem] font-[inherit] text-ink focus:border-green focus:outline-[3px] focus:outline-[#b6d6b0]" type="time" required>
+        <input v-model="input.usualWakeTime" class="min-h-12 w-full rounded-xl border border-night-line bg-night-soft px-[.85rem] py-[.7rem] font-[inherit] text-paper focus:border-dawn focus:outline-[3px] focus:outline-dawn/30" type="time" required>
       </label>
     </div>
 
     <fieldset class="flex flex-wrap gap-[1.2rem] border-0 p-0">
-      <legend class="mb-[.7rem] w-full font-bold">{{ $t('form.caffeineQuestion') }}</legend>
-      <label class="flex items-center gap-2 text-[.9rem] font-[650] text-ink"><input v-model="input.usesCaffeine" class="size-[1.1rem] accent-green" type="radio" :value="true"> {{ $t('form.yes') }}</label>
-      <label class="flex items-center gap-2 text-[.9rem] font-[650] text-ink"><input v-model="input.usesCaffeine" class="size-[1.1rem] accent-green" type="radio" :value="false"> {{ $t('form.no') }}</label>
+      <legend class="mb-[.7rem] w-full font-bold text-paper">{{ $t('form.caffeineQuestion') }}</legend>
+      <label class="flex items-center gap-2 text-[.9rem] font-[650] text-paper/85"><input v-model="input.usesCaffeine" class="size-[1.1rem] accent-dawn" type="radio" :value="true"> {{ $t('form.yes') }}</label>
+      <label class="flex items-center gap-2 text-[.9rem] font-[650] text-paper/85"><input v-model="input.usesCaffeine" class="size-[1.1rem] accent-dawn" type="radio" :value="false"> {{ $t('form.no') }}</label>
     </fieldset>
 
-    <p v-if="error" class="m-0 font-[650] text-[#9c3429]" role="alert">{{ $t(error.key, error.params ?? {}) }}</p>
-    <button class="inline-flex min-h-[3.2rem] cursor-pointer items-center justify-center gap-3 rounded-xl border-0 bg-green px-5 py-[.8rem] font-bold text-white hover:bg-green-dark" type="submit">{{ $t('form.submit') }} <span aria-hidden="true">→</span></button>
-    <p class="-mt-2 mb-0 text-[.82rem] text-muted">{{ $t('form.privacy') }}</p>
+    <p v-if="error" class="m-0 font-[650] text-[#f4a58f]" role="alert">{{ $t(error.key, error.params ?? {}) }}</p>
+    <button class="inline-flex min-h-[3.2rem] cursor-pointer items-center justify-center gap-3 rounded-full border-0 bg-dawn px-7 py-[.8rem] font-bold text-night transition-opacity hover:opacity-90" type="submit">{{ $t('form.submit') }} <span aria-hidden="true">→</span></button>
+    <p class="-mt-2 mb-0 text-[.82rem] text-paper/45">{{ $t('form.privacy') }}</p>
   </form>
 </template>
