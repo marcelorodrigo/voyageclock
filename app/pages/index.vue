@@ -182,7 +182,9 @@ const drawn = computed(() => arcLength.value * progress.value)
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .aurora {
+  .aurora-one,
+  .aurora-two,
+  .aurora-three {
     animation: none;
   }
 }
