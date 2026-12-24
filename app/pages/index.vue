@@ -34,10 +34,12 @@ onMounted(() => {
   arcLength.value = typeof arc.value?.getTotalLength === 'function' ? arc.value.getTotalLength() : 0
   measure()
   window.addEventListener('scroll', onScroll, { passive: true })
+  window.addEventListener('resize', onScroll)
 })
 
 onUnmounted(() => {
   window.removeEventListener('scroll', onScroll)
+  window.removeEventListener('resize', onScroll)
   if (frame) cancelAnimationFrame(frame)
 })
 
@@ -67,7 +69,7 @@ const drawn = computed(() => arcLength.value * progress.value)
         </h1>
         <p class="m-0 max-w-[34rem] text-[1.08rem] leading-[1.7] text-paper/60">{{ $t('home.intro') }}</p>
         <div class="mt-9 flex flex-wrap justify-center gap-4">
-          <NuxtLinkLocale class="inline-flex min-h-[3.4rem] items-center justify-center gap-3 rounded-full bg-paper px-8 font-bold text-night! no-underline transition-colors hover:bg-dawn" to="/plan">{{ $t('home.startPlanning') }} <span aria-hidden="true">→</span></NuxtLinkLocale>
+          <NuxtLinkLocale class="inline-flex min-h-[3.4rem] items-center justify-center gap-3 rounded-full bg-paper px-8 font-bold text-night no-underline transition-colors hover:bg-dawn" to="/plan">{{ $t('home.startPlanning') }} <span aria-hidden="true">→</span></NuxtLinkLocale>
           <NuxtLinkLocale class="inline-flex min-h-[3.4rem] items-center gap-2 rounded-full border border-paper/20 px-6 font-bold text-paper no-underline transition-colors hover:border-dawn hover:text-dawn" to="/science">{{ $t('home.exploreScience') }} <span aria-hidden="true">↗</span></NuxtLinkLocale>
         </div>
 
@@ -126,7 +128,7 @@ const drawn = computed(() => arcLength.value * progress.value)
       <div class="page-shell relative flex flex-col items-center gap-7">
         <p class="m-0 text-[.7rem] font-extrabold tracking-[.18em] text-dawn">{{ $t('home.closingEyebrow') }}</p>
         <h2 class="m-0 max-w-[22ch] whitespace-pre-line font-display text-[clamp(2.2rem,5.6vw,3.8rem)] leading-[1.03] font-extrabold tracking-[-.055em]">{{ $t('home.closingTitle') }}</h2>
-        <NuxtLinkLocale class="inline-flex min-h-[3.4rem] items-center justify-center gap-3 rounded-full bg-dawn px-8 font-bold text-night! no-underline transition-opacity hover:opacity-90" to="/plan">{{ $t('home.buildPlan') }} <span aria-hidden="true">→</span></NuxtLinkLocale>
+        <NuxtLinkLocale class="inline-flex min-h-[3.4rem] items-center justify-center gap-3 rounded-full bg-dawn px-8 font-bold text-night no-underline transition-opacity hover:opacity-90" to="/plan">{{ $t('home.buildPlan') }} <span aria-hidden="true">→</span></NuxtLinkLocale>
       </div>
     </section>
   </div>

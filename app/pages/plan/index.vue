@@ -39,7 +39,7 @@ async function showPlan(result: NonNullable<typeof plan.value>): Promise<void> {
     <aside class="mx-auto mt-8 grid max-w-[52rem] grid-cols-[1.5rem_1fr] gap-x-[.8rem] gap-y-[.4rem] rounded-[1.25rem] border border-night-line bg-night-soft/50 p-[1.3rem] text-paper/70 backdrop-blur">
       <span class="row-span-2 text-[1.3rem] text-dawn" aria-hidden="true">✳</span>
       <p class="m-0 text-[.9rem] leading-[1.6]"><strong class="text-paper">{{ $t('planPage.lightTitle') }}</strong> {{ $t('planPage.lightDescription') }}</p>
-      <NuxtLinkLocale class="col-start-2 text-[.86rem] font-[750] text-dawn! no-underline hover:text-paper!" to="/science">{{ $t('planPage.scienceLink') }} →</NuxtLinkLocale>
+      <NuxtLinkLocale class="col-start-2 text-[.86rem] font-[750] text-dawn no-underline hover:text-paper" to="/science">{{ $t('planPage.scienceLink') }} →</NuxtLinkLocale>
     </aside>
   </div>
 </template>

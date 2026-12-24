@@ -25,7 +25,7 @@ useHead({
 </script>
 
 <template>
-  <div class="site-shell box-border min-h-screen [&_*]:box-border [&_a]:text-inherit [&_button]:font-[inherit] [&_input]:font-[inherit] [&_select]:font-[inherit]">
+  <div class="site-shell box-border min-h-screen [&_*]:box-border [&_button]:font-[inherit] [&_input]:font-[inherit] [&_select]:font-[inherit]">
     <NuxtRouteAnnouncer />
     <SiteHeader />
     <LanguageSuggestion

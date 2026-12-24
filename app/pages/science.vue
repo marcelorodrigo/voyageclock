@@ -45,15 +45,15 @@ useSeoMeta({
 
         <ScienceSection icon="↗" :title="$t('science.sourcesTitle')" tone="gold">
           <ul class="mb-0 pl-5 leading-[1.8] text-paper/65">
-            <li class="[&+li]:mt-[.45rem]"><a class="text-dawn! underline-offset-[3px] hover:text-paper!" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2082105/" target="_blank" rel="noreferrer">{{ $t('science.sourceAasm') }}</a></li>
-            <li class="[&+li]:mt-[.45rem]"><a class="text-dawn! underline-offset-[3px] hover:text-paper!" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1262683/" target="_blank" rel="noreferrer">{{ $t('science.sourceBurgess') }}</a></li>
-            <li class="[&+li]:mt-[.45rem]"><a class="text-dawn! underline-offset-[3px] hover:text-paper!" href="https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits" target="_blank" rel="noreferrer">{{ $t('science.sourceNhlbi') }}</a></li>
-            <li class="[&+li]:mt-[.45rem]"><a class="text-dawn! underline-offset-[3px] hover:text-paper!" href="https://www.nhs.uk/conditions/jet-lag/" target="_blank" rel="noreferrer">{{ $t('science.sourceNhs') }}</a></li>
+            <li class="[&+li]:mt-[.45rem]"><a class="text-dawn underline-offset-[3px] hover:text-paper" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2082105/" target="_blank" rel="noreferrer">{{ $t('science.sourceAasm') }}</a></li>
+            <li class="[&+li]:mt-[.45rem]"><a class="text-dawn underline-offset-[3px] hover:text-paper" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1262683/" target="_blank" rel="noreferrer">{{ $t('science.sourceBurgess') }}</a></li>
+            <li class="[&+li]:mt-[.45rem]"><a class="text-dawn underline-offset-[3px] hover:text-paper" href="https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits" target="_blank" rel="noreferrer">{{ $t('science.sourceNhlbi') }}</a></li>
+            <li class="[&+li]:mt-[.45rem]"><a class="text-dawn underline-offset-[3px] hover:text-paper" href="https://www.nhs.uk/conditions/jet-lag/" target="_blank" rel="noreferrer">{{ $t('science.sourceNhs') }}</a></li>
           </ul>
         </ScienceSection>
 
         <div class="mt-12 flex justify-center">
-          <NuxtLinkLocale class="inline-flex min-h-[3.4rem] items-center justify-center gap-3 rounded-full bg-dawn px-8 font-bold text-night! no-underline transition-opacity hover:opacity-90" to="/plan">{{ $t('science.planCta') }} <span aria-hidden="true">→</span></NuxtLinkLocale>
+          <NuxtLinkLocale class="inline-flex min-h-[3.4rem] items-center justify-center gap-3 rounded-full bg-dawn px-8 font-bold text-night no-underline transition-opacity hover:opacity-90" to="/plan">{{ $t('science.planCta') }} <span aria-hidden="true">→</span></NuxtLinkLocale>
         </div>
       </div>
     </div>
