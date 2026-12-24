@@ -18,10 +18,10 @@ function changeLocale(targetLocale: string) {
 </script>
 
 <template>
-  <label class="flex items-center gap-2 text-[.85rem] font-[650] text-ink">
+  <label class="flex items-center gap-2 text-[.85rem] font-[650] text-paper">
     <span>{{ $t('app.language') }}</span>
     <select
-      class="min-h-10 rounded-lg border border-[#cbd9c9] bg-white px-2 py-1 font-[inherit]"
+      class="min-h-10 rounded-lg border border-night-line bg-night-soft px-2 py-1 font-[inherit] text-paper"
       :value="locale"
       :aria-label="$t('app.language')"
       @change="changeLocale(($event.target as HTMLSelectElement).value)"
