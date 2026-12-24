@@ -21,7 +21,7 @@ export default defineNuxtConfig({
     ],
   },
   devtools: { enabled: true },
-  modules: ['@nuxt/test-utils/module', '@nuxtjs/seo', '@nuxt/eslint', '@nuxtjs/i18n'],
+  modules: ['@nuxt/test-utils/module', '@nuxtjs/seo', '@nuxt/eslint', '@nuxtjs/i18n', '@ui-sdk/vue'],
   css: ['~/assets/css/tailwind.css'],
   vite: {
     plugins: [tailwindcss()],
